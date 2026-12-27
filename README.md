@@ -1,6 +1,6 @@
 # Abaseen Ahmed
 
-**AI/ML Engineer | Python Developer | Full-Stack Engineer**
+**AI/ML Engineer | MERN Stack Developer | Python Developer**
 
 I build practical machine learning systems, API-backed applications, and accessible web experiences. My work focuses on data preparation, leakage-safe model evaluation, model deployment, explainability, and end-to-end software engineering.
 
@@ -9,7 +9,8 @@ I build practical machine learning systems, API-backed applications, and accessi
 - Machine learning and model evaluation
 - Python, pandas, scikit-learn, XGBoost
 - FastAPI and REST API development
-- React, JavaScript, and TypeScript
+- MERN stack: MongoDB, Express.js, React, and Node.js
+- JavaScript and TypeScript
 - End-to-end application architecture
 - Docker, Git, and GitHub workflows
 
@@ -25,7 +26,7 @@ I build practical machine learning systems, API-backed applications, and accessi
 
 ```text
 Python | NumPy | pandas | scikit-learn | XGBoost | FastAPI
-JavaScript | React | TypeScript | HTML | CSS
+MongoDB | Express.js | React | Node.js | JavaScript | TypeScript
 Git | GitHub | Docker | REST APIs
 ```
 
